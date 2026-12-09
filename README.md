@@ -93,7 +93,7 @@ AI_Internal_Audit_System/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/Dev-RahulSai/AI-Internal-Audit-Compliance-System.git
 cd AI_Internal_Audit_System
 ```
 

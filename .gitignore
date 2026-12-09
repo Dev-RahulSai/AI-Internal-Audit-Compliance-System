@@ -1,0 +1,36 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Pytest
+.pytest_cache/
+
+# Generated audit reports
+reports/*
+!reports/.gitkeep
+
+# Reviewer database
+data/review_workflow.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded evidence
+data/evidence/
+
+# Generated validation outputs
+data/rejected_expenses.csv
+data/validation_report.json
+data/cleaned_expenses.csv
+
+# Environment variables
+.env
+
+# IDE
+.vscode/

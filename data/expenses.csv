@@ -1,0 +1,156 @@
+expense_id,employee_id,employee_name,department,expense_date,category,merchant,description,amount,currency,approval_status,approver_id,receipt_provided,payment_reference
+EXP0001,E002,Priya Sharma,HR,2026-09-18,Meals,Spice Garden,Meals expense,1601.64,INR,Approved,AP104,Yes,PAY809570
+EXP0002,E009,Rohan Patel,Sales,2026-09-12,Meals,Food Court,Meals expense,1295.75,INR,Approved,AP101,Yes,PAY629903
+EXP0003,E010,Divya Iyer,HR,2026-11-23,Meals,Spice Garden,Meals expense,1236.52,INR,Rejected,,No,PAY331148
+EXP0004,E008,Meera Nair,IT,2026-11-29,Client Entertainment,Business Bistro,Client Entertainment expense,1963.88,INR,Approved,AP103,Yes,PAY391369
+EXP0005,E003,Kiran Kumar,IT,2026-09-14,Travel,City Cabs,Travel expense,12208.75,INR,Pending,,No,PAY201414
+EXP0006,E006,Ananya Das,Operations,2026-11-08,Accommodation,Grand Hotel,Accommodation expense,6197.63,INR,Approved,AP108,No,PAY182627
+EXP0007,E009,Rohan Patel,Sales,2026-10-17,Accommodation,City Residency,Accommodation expense,8476.99,INR,Rejected,,Yes,PAY838797
+EXP0008,E002,Priya Sharma,HR,2026-09-11,Meals,Food Court,Meals expense,1439.06,INR,Pending,,Yes,PAY498591
+EXP0009,E005,Rahul Verma,Marketing,2026-09-21,Office Supplies,Stationery Hub,Office Supplies expense,2738.09,INR,Pending,,Yes,PAY319684
+EXP0010,E005,Rahul Verma,Marketing,2026-09-10,Fuel,Quick Fuel,Fuel expense,4783.27,INR,Rejected,,Yes,PAY271339
+EXP0011,E008,Meera Nair,IT,2026-11-28,Office Supplies,Tech Store,Office Supplies expense,1220.28,INR,Rejected,,No,PAY817870
+EXP0012,E006,Ananya Das,Operations,2026-10-22,Meals,Cafe Central,Meals expense,563.82,INR,Approved,AP106,No,PAY321231
+EXP0013,E010,Divya Iyer,HR,2026-11-03,Fuel,Highway Petrol,Fuel expense,1673.39,INR,Rejected,,No,PAY249811
+EXP0014,E005,Rahul Verma,Marketing,2026-11-08,Travel,Metro Travels,Travel expense,3219.84,INR,Rejected,,No,PAY711878
+EXP0015,E007,Vikram Singh,Finance,2026-11-03,Accommodation,Grand Hotel,Accommodation expense,2315.14,INR,Approved,AP109,No,PAY214975
+EXP0016,E003,Kiran Kumar,IT,2026-10-25,Fuel,Quick Fuel,Fuel expense,899.91,INR,Approved,,No,PAY500156
+EXP0017,E010,Divya Iyer,HR,2026-09-02,Office Supplies,Tech Store,Office Supplies expense,2295.82,INR,Approved,,Yes,PAY814825
+EXP0018,E009,Rohan Patel,Sales,2026-09-15,Accommodation,Comfort Stay,Accommodation expense,7862.85,INR,Approved,,No,PAY265840
+EXP0019,E008,Meera Nair,IT,2026-10-04,Meals,Spice Garden,Meals expense,2031.48,INR,Approved,,Yes,PAY632342
+EXP0020,E002,Priya Sharma,HR,2026-11-04,Fuel,Quick Fuel,Fuel expense,1592.22,INR,Approved,,Yes,PAY492077
+EXP0021,E003,Kiran Kumar,IT,2026-09-01,Client Entertainment,Business Bistro,Client Entertainment expense,14400.0,INR,Approved,AP101,No,PAY120422
+EXP0022,E002,Priya Sharma,HR,2026-10-01,Accommodation,Grand Hotel,Accommodation expense,21600.0,INR,Approved,AP101,Yes,PAY694916
+EXP0023,E002,Priya Sharma,HR,2026-09-17,Meals,Food Court,Meals expense,4500.0,INR,Approved,AP101,No,PAY676510
+EXP0024,E003,Kiran Kumar,IT,2026-10-25,Accommodation,Grand Hotel,Accommodation expense,21600.0,INR,Approved,AP101,Yes,PAY847581
+EXP0025,E005,Rahul Verma,Marketing,2026-10-18,Office Supplies,Stationery Hub,Office Supplies expense,9000.0,INR,Approved,AP101,No,PAY226882
+EXP0026,E004,Sneha Reddy,Sales,2026-11-10,Travel,Metro Travels,Travel expense,85000,INR,Approved,AP102,Yes,PAY107540
+EXP0027,E002,Priya Sharma,HR,2026-09-05,Travel,Metro Travels,Fuel expense,95000,INR,Approved,AP102,Yes,PAY639131
+EXP0028,E004,Sneha Reddy,Sales,2026-09-17,Travel,Metro Travels,Accommodation expense,120000,INR,Approved,AP102,No,PAY354801
+EXP0029,E008,Meera Nair,IT,2026-10-16,Office Supplies,Stationery Hub,Office Supplies expense,890.2,INR,Approved,AP107,No,PAY589710
+EXP0030,E001,Arjun Rao,Finance,2026-09-13,Fuel,Quick Fuel,Fuel expense,3367.28,INR,Rejected,,No,PAY863587
+EXP0031,E006,Ananya Das,Operations,2026-10-28,Meals,Food Court,Meals expense,603.53,INR,Approved,AP109,No,PAY292401
+EXP0032,E005,Rahul Verma,Marketing,2026-11-10,Office Supplies,Office Mart,Office Supplies expense,1136.7,INR,Approved,AP108,Yes,PAY783823
+EXP0033,E009,Rohan Patel,Sales,2026-10-23,Meals,Cafe Central,Meals expense,2062.22,INR,Approved,AP103,No,PAY324130
+EXP0034,E007,Vikram Singh,Finance,2026-10-04,Meals,Cafe Central,Meals expense,433.39,INR,Approved,AP107,Yes,PAY543555
+EXP0035,E009,Rohan Patel,Sales,2026-10-08,Fuel,Quick Fuel,Fuel expense,3692.04,INR,Approved,AP104,Yes,PAY707314
+EXP0036,E009,Rohan Patel,Sales,2026-11-14,Meals,Cafe Central,Meals expense,1614.65,INR,Approved,AP101,Yes,PAY159642
+EXP0037,E009,Rohan Patel,Sales,2026-09-09,Meals,Spice Garden,Meals expense,1823.97,INR,Approved,AP110,Yes,PAY523389
+EXP0038,E002,Priya Sharma,HR,2026-09-06,Client Entertainment,Event Lounge,Client Entertainment expense,1749.64,INR,Rejected,,No,PAY789305
+EXP0039,E010,Divya Iyer,HR,2026-09-27,Client Entertainment,Business Bistro,Client Entertainment expense,3602.64,INR,Pending,,Yes,PAY378517
+EXP0040,E007,Vikram Singh,Finance,2026-10-29,Travel,Metro Travels,Travel expense,8596.88,INR,Pending,,Yes,PAY109767
+EXP0041,E008,Meera Nair,IT,2026-11-08,Client Entertainment,Event Lounge,Client Entertainment expense,6789.64,INR,Approved,AP102,Yes,PAY238890
+EXP0042,E006,Ananya Das,Operations,2026-10-07,Meals,Food Court,Meals expense,1880.52,INR,Pending,,No,PAY974244
+EXP0043,E009,Rohan Patel,Sales,2026-11-07,Fuel,Quick Fuel,Fuel expense,1612.59,INR,Rejected,,Yes,PAY795613
+EXP0044,E002,Priya Sharma,HR,2026-09-20,Travel,Metro Travels,Travel expense,3445.49,INR,Approved,AP109,Yes,PAY734210
+EXP0045,E004,Sneha Reddy,Sales,2026-11-21,Fuel,Highway Petrol,Fuel expense,1814.4,INR,Rejected,,No,PAY363319
+EXP0046,E001,Arjun Rao,Finance,2026-09-06,Meals,Food Court,Meals expense,1384.43,INR,Pending,,Yes,PAY908577
+EXP0047,E003,Kiran Kumar,IT,2026-11-10,Fuel,Highway Petrol,Fuel expense,4998.99,INR,Approved,AP108,Yes,PAY217308
+EXP0048,E002,Priya Sharma,HR,2026-09-05,Fuel,Highway Petrol,Fuel expense,4619.64,INR,Rejected,,Yes,PAY550664
+EXP0049,E003,Kiran Kumar,IT,2026-09-27,Meals,Spice Garden,Meals expense,724.22,INR,Approved,AP106,Yes,PAY799330
+EXP0050,E002,Priya Sharma,HR,2026-11-19,Accommodation,City Residency,Accommodation expense,7979.17,INR,Pending,,Yes,PAY348237
+EXP0051,E003,Kiran Kumar,IT,2026-10-13,Travel,Metro Travels,Travel expense,11249.91,INR,Approved,AP103,Yes,PAY379766
+EXP0052,E003,Kiran Kumar,IT,2026-09-29,Fuel,Quick Fuel,Fuel expense,640.48,INR,Approved,AP108,No,PAY466643
+EXP0053,E005,Rahul Verma,Marketing,2026-09-25,Travel,Metro Travels,Travel expense,2919.98,INR,Rejected,,Yes,PAY392136
+EXP0054,E002,Priya Sharma,HR,2026-10-22,Accommodation,City Residency,Accommodation expense,3646.58,INR,Rejected,,Yes,PAY128941
+EXP0055,E002,Priya Sharma,HR,2026-09-05,Accommodation,Grand Hotel,Accommodation expense,1903.53,INR,Pending,,No,PAY462479
+EXP0056,E006,Ananya Das,Operations,2026-09-15,Office Supplies,Stationery Hub,Office Supplies expense,2615.77,INR,Rejected,,Yes,PAY367095
+EXP0057,E001,Arjun Rao,Finance,2026-11-08,Fuel,Quick Fuel,Fuel expense,2280.29,INR,Rejected,,Yes,PAY552248
+EXP0058,E002,Priya Sharma,HR,2026-10-11,Fuel,Quick Fuel,Fuel expense,4703.85,INR,Rejected,,Yes,PAY631756
+EXP0059,E005,Rahul Verma,Marketing,2026-11-29,Fuel,Highway Petrol,Fuel expense,2141.96,INR,Pending,,Yes,PAY301158
+EXP0060,E007,Vikram Singh,Finance,2026-09-23,Fuel,Highway Petrol,Fuel expense,4801.82,INR,Rejected,,No,PAY674553
+EXP0061,E001,Arjun Rao,Finance,2026-11-14,Accommodation,City Residency,Accommodation expense,2997.83,INR,Pending,,Yes,PAY587575
+EXP0062,E008,Meera Nair,IT,2026-10-31,Office Supplies,Tech Store,Office Supplies expense,2903.85,INR,Rejected,,Yes,PAY790855
+EXP0063,E002,Priya Sharma,HR,2026-11-19,Accommodation,Comfort Stay,Accommodation expense,5306.07,INR,Rejected,,Yes,PAY958179
+EXP0064,E004,Sneha Reddy,Sales,2026-09-04,Fuel,Quick Fuel,Fuel expense,1652.1,INR,Approved,AP103,Yes,PAY598216
+EXP0065,E010,Divya Iyer,HR,2026-11-13,Meals,Food Court,Meals expense,1022.22,INR,Rejected,,No,PAY618392
+EXP0066,E007,Vikram Singh,Finance,2026-09-01,Travel,City Cabs,Travel expense,1966.78,INR,Rejected,,No,PAY329471
+EXP0067,E003,Kiran Kumar,IT,2026-10-02,Fuel,Quick Fuel,Fuel expense,2689.79,INR,Approved,AP109,No,PAY239816
+EXP0068,E008,Meera Nair,IT,2026-11-16,Fuel,Highway Petrol,Fuel expense,2755.66,INR,Rejected,,No,PAY742412
+EXP0069,E009,Rohan Patel,Sales,2026-10-28,Office Supplies,Office Mart,Office Supplies expense,3546.86,INR,Rejected,,No,PAY571932
+EXP0070,E005,Rahul Verma,Marketing,2026-11-06,Travel,Metro Travels,Travel expense,10724.27,INR,Pending,,Yes,PAY387936
+EXP0071,E008,Meera Nair,IT,2026-10-13,Meals,Cafe Central,Meals expense,1544.93,INR,Approved,AP105,Yes,PAY245095
+EXP0072,E003,Kiran Kumar,IT,2026-09-09,Travel,Metro Travels,Travel expense,4945.4,INR,Approved,AP104,No,PAY446954
+EXP0073,E009,Rohan Patel,Sales,2026-10-20,Office Supplies,Tech Store,Office Supplies expense,1825.46,INR,Approved,AP107,Yes,PAY998348
+EXP0074,E010,Divya Iyer,HR,2026-10-09,Office Supplies,Stationery Hub,Office Supplies expense,2079.47,INR,Pending,,No,PAY664365
+EXP0075,E009,Rohan Patel,Sales,2026-09-29,Client Entertainment,Business Bistro,Client Entertainment expense,6115.34,INR,Pending,,No,PAY609232
+EXP0076,E001,Arjun Rao,Finance,2026-10-22,Office Supplies,Tech Store,Office Supplies expense,1494.94,INR,Rejected,,Yes,PAY981334
+EXP0077,E008,Meera Nair,IT,2026-09-04,Travel,Metro Travels,Travel expense,12506.13,INR,Rejected,,Yes,PAY188025
+EXP0078,E007,Vikram Singh,Finance,2026-10-04,Travel,Metro Travels,Travel expense,11065.67,INR,Approved,AP101,Yes,PAY321941
+EXP0079,E008,Meera Nair,IT,2026-10-06,Accommodation,Comfort Stay,Accommodation expense,3508.76,INR,Pending,,Yes,PAY975467
+EXP0080,E002,Priya Sharma,HR,2026-09-07,Office Supplies,Stationery Hub,Office Supplies expense,180.44,INR,Rejected,,Yes,PAY781725
+EXP0081,E002,Priya Sharma,HR,2026-09-26,Fuel,Quick Fuel,Fuel expense,301.29,INR,Approved,AP104,Yes,PAY350132
+EXP0082,E003,Kiran Kumar,IT,2026-09-28,Office Supplies,Stationery Hub,Office Supplies expense,2878.25,INR,Rejected,,Yes,PAY904150
+EXP0083,E006,Ananya Das,Operations,2026-09-15,Travel,City Cabs,Travel expense,7764.54,INR,Rejected,,Yes,PAY213349
+EXP0084,E010,Divya Iyer,HR,2026-11-26,Meals,Cafe Central,Meals expense,1981.0,INR,Rejected,,No,PAY849747
+EXP0085,E004,Sneha Reddy,Sales,2026-10-02,Meals,Food Court,Meals expense,1299.0,INR,Rejected,,Yes,PAY991597
+EXP0086,E010,Divya Iyer,HR,2026-09-06,Meals,Cafe Central,Meals expense,1712.36,INR,Rejected,,No,PAY793655
+EXP0087,E006,Ananya Das,Operations,2026-09-02,Meals,Cafe Central,Meals expense,1124.57,INR,Pending,,No,PAY210665
+EXP0088,E007,Vikram Singh,Finance,2026-09-20,Accommodation,Comfort Stay,Accommodation expense,6519.41,INR,Pending,,Yes,PAY869440
+EXP0089,E009,Rohan Patel,Sales,2026-11-01,Fuel,Highway Petrol,Fuel expense,1450.41,INR,Rejected,,No,PAY965845
+EXP0090,E010,Divya Iyer,HR,2026-10-06,Accommodation,Comfort Stay,Accommodation expense,3355.28,INR,Approved,AP102,Yes,PAY886931
+EXP0091,E008,Meera Nair,IT,2026-10-14,Client Entertainment,Event Lounge,Client Entertainment expense,4189.22,INR,Pending,,No,PAY992288
+EXP0092,E006,Ananya Das,Operations,2026-10-04,Travel,Metro Travels,Travel expense,6267.51,INR,Pending,,Yes,PAY725113
+EXP0093,E005,Rahul Verma,Marketing,2026-10-01,Client Entertainment,Business Bistro,Client Entertainment expense,168.01,INR,Approved,AP102,No,PAY682144
+EXP0094,E004,Sneha Reddy,Sales,2026-11-02,Fuel,Highway Petrol,Fuel expense,2480.47,INR,Rejected,,Yes,PAY197573
+EXP0095,E005,Rahul Verma,Marketing,2026-11-24,Travel,Rail Connect,Travel expense,5215.67,INR,Approved,AP105,Yes,PAY596249
+EXP0096,E009,Rohan Patel,Sales,2026-11-10,Client Entertainment,Business Bistro,Client Entertainment expense,2403.17,INR,Rejected,,Yes,PAY836996
+EXP0097,E008,Meera Nair,IT,2026-09-25,Accommodation,Comfort Stay,Accommodation expense,3196.89,INR,Approved,AP102,Yes,PAY878967
+EXP0098,E009,Rohan Patel,Sales,2026-10-06,Fuel,Highway Petrol,Fuel expense,1025.75,INR,Approved,AP108,Yes,PAY973074
+EXP0099,E004,Sneha Reddy,Sales,2026-09-02,Accommodation,City Residency,Accommodation expense,2397.58,INR,Approved,AP105,Yes,PAY387636
+EXP0100,E001,Arjun Rao,Finance,2026-09-17,Meals,Spice Garden,Meals expense,1220.55,INR,Rejected,,No,PAY207570
+EXP0101,E001,Arjun Rao,Finance,2026-10-27,Client Entertainment,Business Bistro,Client Entertainment expense,2005.07,INR,Pending,,Yes,PAY153872
+EXP0102,E005,Rahul Verma,Marketing,2026-11-02,Office Supplies,Office Mart,Office Supplies expense,573.46,INR,Approved,AP107,Yes,PAY259097
+EXP0103,E003,Kiran Kumar,IT,2026-09-16,Client Entertainment,Business Bistro,Client Entertainment expense,6459.14,INR,Approved,AP104,Yes,PAY913373
+EXP0104,E009,Rohan Patel,Sales,2026-10-09,Office Supplies,Tech Store,Office Supplies expense,1969.64,INR,Pending,,No,PAY420214
+EXP0105,E010,Divya Iyer,HR,2026-09-13,Client Entertainment,Event Lounge,Client Entertainment expense,503.54,INR,Rejected,,Yes,PAY377501
+EXP0106,E002,Priya Sharma,HR,2026-09-10,Travel,City Cabs,Travel expense,3134.29,INR,Rejected,,Yes,PAY528361
+EXP0107,E008,Meera Nair,IT,2026-09-05,Fuel,Quick Fuel,Fuel expense,3069.06,INR,Pending,,Yes,PAY841296
+EXP0108,E005,Rahul Verma,Marketing,2026-10-04,Fuel,Quick Fuel,Fuel expense,4398.03,INR,Approved,AP104,No,PAY220351
+EXP0109,E009,Rohan Patel,Sales,2026-09-19,Travel,City Cabs,Travel expense,8292.58,INR,Pending,,Yes,PAY273982
+EXP0110,E005,Rahul Verma,Marketing,2026-10-07,Client Entertainment,Business Bistro,Client Entertainment expense,5118.02,INR,Rejected,,Yes,PAY591465
+EXP0111,E005,Rahul Verma,Marketing,2026-11-04,Fuel,Highway Petrol,Fuel expense,2112.54,INR,Pending,,No,PAY184349
+EXP0112,E010,Divya Iyer,HR,2026-10-12,Meals,Spice Garden,Meals expense,1901.08,INR,Rejected,,Yes,PAY127121
+EXP0113,E002,Priya Sharma,HR,2026-11-15,Travel,City Cabs,Travel expense,12268.18,INR,Rejected,,Yes,PAY704238
+EXP0114,E001,Arjun Rao,Finance,2026-10-27,Travel,Metro Travels,Travel expense,6051.84,INR,Rejected,,Yes,PAY713762
+EXP0115,E007,Vikram Singh,Finance,2026-10-15,Fuel,Highway Petrol,Fuel expense,4171.22,INR,Approved,AP108,Yes,PAY436653
+EXP0116,E002,Priya Sharma,HR,2026-11-03,Travel,Metro Travels,Travel expense,4272.02,INR,Rejected,,No,PAY953085
+EXP0117,E009,Rohan Patel,Sales,2026-10-03,Meals,Cafe Central,Meals expense,1021.02,INR,Pending,,Yes,PAY910075
+EXP0118,E007,Vikram Singh,Finance,2026-10-30,Client Entertainment,Business Bistro,Client Entertainment expense,5627.01,INR,Approved,AP109,Yes,PAY296694
+EXP0119,E009,Rohan Patel,Sales,2026-11-20,Accommodation,Comfort Stay,Accommodation expense,6388.6,INR,Pending,,Yes,PAY313446
+EXP0120,E005,Rahul Verma,Marketing,2026-10-27,Client Entertainment,Business Bistro,Client Entertainment expense,977.79,INR,Pending,,Yes,PAY130271
+EXP0121,E010,Divya Iyer,HR,2026-11-10,Travel,City Cabs,Travel expense,9078.75,INR,Pending,,No,PAY197736
+EXP0122,E004,Sneha Reddy,Sales,2026-11-03,Meals,Spice Garden,Meals expense,1034.43,INR,Approved,AP103,Yes,PAY633590
+EXP0123,E005,Rahul Verma,Marketing,2026-10-02,Office Supplies,Stationery Hub,Office Supplies expense,3564.1,INR,Pending,,Yes,PAY502219
+EXP0124,E004,Sneha Reddy,Sales,2026-10-06,Client Entertainment,Business Bistro,Client Entertainment expense,3505.21,INR,Approved,AP102,Yes,PAY925981
+EXP0125,E009,Rohan Patel,Sales,2026-10-09,Accommodation,City Residency,Accommodation expense,8387.55,INR,Pending,,No,PAY255813
+EXP0126,E008,Meera Nair,IT,2026-11-10,Client Entertainment,Business Bistro,Client Entertainment expense,3345.09,INR,Pending,,No,PAY437408
+EXP0127,E004,Sneha Reddy,Sales,2026-09-30,Fuel,Highway Petrol,Fuel expense,1294.03,INR,Pending,,Yes,PAY433632
+EXP0128,E008,Meera Nair,IT,2026-10-20,Fuel,Quick Fuel,Fuel expense,4667.15,INR,Pending,,No,PAY138817
+EXP0129,E003,Kiran Kumar,IT,2026-09-13,Client Entertainment,Business Bistro,Client Entertainment expense,6567.87,INR,Pending,,Yes,PAY651499
+EXP0130,E008,Meera Nair,IT,2026-11-23,Meals,Food Court,Meals expense,1562.95,INR,Pending,,Yes,PAY592296
+EXP0131,E005,Rahul Verma,Marketing,2026-11-23,Accommodation,Grand Hotel,Accommodation expense,6394.92,INR,Pending,,Yes,PAY993744
+EXP0132,E009,Rohan Patel,Sales,2026-11-02,Office Supplies,Tech Store,Office Supplies expense,4059.68,INR,Rejected,,Yes,PAY747453
+EXP0133,E002,Priya Sharma,HR,2026-09-30,Travel,Rail Connect,Travel expense,8084.19,INR,Pending,,Yes,PAY555052
+EXP0134,E002,Priya Sharma,HR,2026-09-22,Fuel,Highway Petrol,Fuel expense,3619.45,INR,Approved,AP108,Yes,PAY148225
+EXP0135,E006,Ananya Das,Operations,2026-10-26,Meals,Food Court,Meals expense,694.07,INR,Pending,,Yes,PAY656968
+EXP0136,E007,Vikram Singh,Finance,2026-09-23,Client Entertainment,Event Lounge,Client Entertainment expense,4668.06,INR,Approved,AP103,No,PAY749813
+EXP0137,E004,Sneha Reddy,Sales,2026-10-30,Office Supplies,Tech Store,Office Supplies expense,3888.24,INR,Approved,AP104,Yes,PAY581894
+EXP0138,E005,Rahul Verma,Marketing,2026-10-07,Fuel,Quick Fuel,Fuel expense,146.99,INR,Pending,,Yes,PAY563187
+EXP0139,E006,Ananya Das,Operations,2026-11-28,Client Entertainment,Business Bistro,Client Entertainment expense,2104.33,INR,Pending,,No,PAY986365
+EXP0140,E005,Rahul Verma,Marketing,2026-09-14,Travel,City Cabs,Travel expense,12742.08,INR,Pending,,No,PAY699704
+EXP0141,E006,Ananya Das,Operations,2026-10-08,Client Entertainment,Event Lounge,Client Entertainment expense,2082.35,INR,Rejected,,No,PAY387813
+EXP0142,E001,Arjun Rao,Finance,2026-09-07,Client Entertainment,Business Bistro,Client Entertainment expense,5895.95,INR,Rejected,,Yes,PAY913423
+EXP0143,E004,Sneha Reddy,Sales,2026-11-19,Client Entertainment,Business Bistro,Client Entertainment expense,5472.94,INR,Approved,AP104,Yes,PAY758765
+EXP0144,E002,Priya Sharma,HR,2026-10-27,Fuel,Quick Fuel,Fuel expense,3331.7,INR,Pending,,Yes,PAY867934
+EXP0145,E003,Kiran Kumar,IT,2026-10-24,Meals,Food Court,Meals expense,1942.0,INR,Pending,,Yes,PAY238579
+EXP0146,E009,Rohan Patel,Sales,2026-09-22,Accommodation,Comfort Stay,Accommodation expense,5461.61,INR,Pending,,No,PAY945664
+EXP0147,E005,Rahul Verma,Marketing,2026-09-10,Fuel,Quick Fuel,Fuel expense,4451.98,INR,Approved,AP108,Yes,PAY809176
+EXP0148,E007,Vikram Singh,Finance,2026-09-02,Client Entertainment,Business Bistro,Client Entertainment expense,2550.69,INR,Pending,,Yes,PAY576877
+EXP0149,E006,Ananya Das,Operations,2026-11-14,Fuel,Highway Petrol,Fuel expense,3845.06,INR,Pending,,Yes,PAY213609
+EXP0150,E004,Sneha Reddy,Sales,2026-10-12,Office Supplies,Tech Store,Office Supplies expense,203.85,INR,Rejected,,Yes,PAY779112
+EXP0151,E002,Priya Sharma,HR,2026-09-18,Meals,Spice Garden,Meals expense,1601.64,INR,Approved,AP104,Yes,PAY809570
+EXP0152,E009,Rohan Patel,Sales,2026-09-12,Meals,Food Court,Meals expense,1295.75,INR,Approved,AP101,Yes,PAY629903
+EXP0153,E010,Divya Iyer,HR,2026-11-23,Meals,Spice Garden,Meals expense,1236.52,INR,Rejected,,No,PAY331148
+EXP0154,E008,Meera Nair,IT,2026-11-29,Client Entertainment,Business Bistro,Client Entertainment expense,1963.88,INR,Approved,AP103,Yes,PAY391369
+EXP0155,E003,Kiran Kumar,IT,2026-09-14,Travel,City Cabs,Travel expense,12208.75,INR,Pending,,No,PAY201414
